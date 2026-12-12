@@ -1,10 +1,10 @@
 # Jubayer Ahmad
 
-> Dynamic business student with proven expertise in operations, brand strategy, content management, and team leadership. BBA student at IBA, University of Rajshahi.
+> BBA student at IBA, University of Rajshahi, with work experience in operations, content and marketing.
 
 ## About
 
-Jubayer Ahmad is a BBA student at IBA, University of Rajshahi who combines analytical strategy with storytelling flair. He has led operations at scale — managing large teams, coordinating complex workflows, and delivering results under pressure. His experience spans large-scale operations management, content strategy, brand campaigns, quality assurance, and cross-functional team leadership.
+Jubayer Ahmad is a BBA student at IBA, University of Rajshahi who has worked alongside his studies since 2021 in operations, content and marketing roles. He likes simplifying repetitive work, often with Google Apps Script or small web tools, and is building data skills with SQL, Power BI and Looker.
 
 ## Links
 
@@ -14,15 +14,29 @@ Jubayer Ahmad is a BBA student at IBA, University of Rajshahi who combines analy
 - [LinkedIn](https://linkedin.com/in/ahmadjubayer)
 - [Email](mailto:hi@jubayer.pro)
 
+## Projects
+
+- [InstaWarn](https://huggingface.co/spaces/jubayerahmad/InstaWarn): Early-warning prototype for Bangladesh that turns a national weather advisory into local Bangla warning messages, built on open data. 2nd runner-up, Mapathon 2026. Code: https://github.com/jubayer360/InstaWarn
+- [Hello IBA](https://www.helloiba.com/): Alumni directory for the IBA, University of Rajshahi network, searchable by batch, company or industry.
+- [Unravel Hexa Operations Workflow](https://www.jubayer.pro/unravel_hexa/): Registration portal, payment verifier, mailers and onboarding tools for an RUBC case competition with 300+ participants.
+- [AI Content Assistant](https://mycontentassistant.vercel.app/): Turns subtitle files or audio clips into editable text using the Gemini API. Built at Programming Hero.
+- [The Computer That Refused to Fail](https://youtu.be/EpAYtlnugR0): A 3:39 video on the Apollo 11 guidance computer, researched, scripted and produced at Programming Hero.
+
 ## Experience
 
-- [Product Operations Associate — Chorcha](https://www.jubayer.pro/#experience) (Sep 2026 – Present): Improving Android app UX for 30K+ active users, coordinating cross-functional teams, maintaining content distribution across web and Android, and testing the app to identify flaws and maintain reporting.
-- [Leadership Facilitator — Bangladesh Youth Leadership Center (BYLC)](https://www.jubayer.pro/#experience) (Aug 2026 – Sep 2026): Helped 70+ students learn leadership and mentored 10 specifically, coordinated offline and online classes, and maintained the systemic database and resource archive.
-- [Marketing Intern — Programming Hero](https://www.jubayer.pro/#experience) (Sep 2025 – Jan 2026): Created impactful content, built an AI Content Assistant reaching 30K+ audience, managed social media presence, and optimized campaigns for the Web Development bootcamp.
-- [Branch Incharge — Academy of Champion Students (ACS) · ACHIEVE Exam Center](https://www.jubayer.pro/#experience) (Sep 2024 – Feb 2025): Led the full launching operations managing 1,300+ enrolled students with 400-600 daily attendance.
-- [Course Coordinator — Academy of Champion Students](https://www.jubayer.pro/#experience) (Feb 2024 – Sep 2024): Managed content distribution pipeline reaching 5,000+ active learners daily.
-- [Team Lead, Remote Coordinators — Academy of Champion Students (ACS) · Apar's Classroom](https://www.jubayer.pro/#experience) (Feb 2021 – Aug 2022): Led 7+ coordinators of crash courses for 30,000+ SSC & HSC students.
-- [Team Lead, QAC — 10 Minute School](https://www.jubayer.pro/#experience) (Apr 2021 – May 2022): Executed quality assurance projects serving thousands of students nationwide.
+- [Product Operations Associate — Chorcha](https://www.jubayer.pro/#experience) (Sep 2026 – Present): Tests the Android app (30K+ active users), reports bugs, suggests UX improvements, and publishes content across web and Android.
+- [Leadership Facilitator — Bangladesh Youth Leadership Center (BYLC)](https://www.jubayer.pro/#experience) (Aug 2026 – Sep 2026): Facilitated leadership sessions for 70+ participants and mentored a group of 10.
+- [Marketing Intern — Programming Hero](https://www.jubayer.pro/#experience) (Sep 2025 – Jan 2026): Produced videos, built an AI Content Assistant, and ran social media for the Web Development bootcamp.
+- [Branch In-charge — Academy of Champion Students (ACS) · ACHIEVE Exam Center](https://www.jubayer.pro/#experience) (Sep 2024 – Feb 2025): Set up and ran the first offline branch, with 1,300+ enrolled students and 400–600 visits a day.
+- [Course Coordinator — Academy of Champion Students](https://www.jubayer.pro/#experience) (Feb 2024 – Sep 2024): Scheduled and published content for about 5,000 daily users.
+- [Team Lead, Remote Coordinators — Academy of Champion Students (ACS) · Apar's Classroom](https://www.jubayer.pro/#experience) (Feb 2021 – Aug 2022): Led 7 remote coordinators for programs with 30,000+ enrolled students.
+- [Team Lead, QAC — 10 Minute School](https://www.jubayer.pro/#experience) (Apr 2021 – May 2022): Led a 7-person content quality review team.
+
+## Clubs & Volunteering
+
+- CaseCation Season 2 (RUBC, 2025), Tech Team and Branding & Production Team: national business case competition with 1,100+ participants and 408 teams. Wrote 10,000+ lines of automation code, built 10+ systems and email templates for 408 teams, did post-production for 4 videos, and ran the giant screen at the grand finale (450+ pieces of content).
+- Rajshahi University Business Club (RUBC), Management Associate (Dec 2024 – Present): Unravel Hexa automation (300+ participants), hosted From Degree to Destination (60+ participants), email automation for Unilever Learn to Lead (230+ participants).
+- Biral Academy of Science, Volunteer (2017 – Present): Hosted the Biral Regional Math Olympiad 2025 (1,000+ participants).
 
 ## Achievements
 
@@ -37,8 +51,6 @@ Jubayer Ahmad is a BBA student at IBA, University of Rajshahi who combines analy
 - [Intermediate SQL](https://www.datacamp.com/completed/statement-of-accomplishment/course/deb0ecc73b196c378ddc5b3c035ad9afc766901b) — DataCamp (August 2026)
 - [Introduction to Looker](https://www.skills.google/public_profiles/b93ae3a2-bb16-40f7-a2c7-ea28f763ce13/badges/27251905) — Google Skills (August 2026)
 - [Introduction to SQL](https://www.datacamp.com/completed/statement-of-accomplishment/course/74d1c874f14169e3349111c3f41770134768c332) — DataCamp (August 2026)
-- [Pinterest Media Buyer](https://www.pinterestacademy.com/student/award/hAxwBxujZ7xXkFHJDc9jpD65) — Pinterest Academy (July 2026)
-- [Reddit Ads](https://adsformula.redditforbusiness.com/student/award/1BQd2NNMxAd6VjqeJCV3ko9A) — Reddit for Business (July 2026)
 - [Google Workspace with Gemini Specialization](https://www.coursera.org/account/accomplishments/specialization/4J54LP11XFVX) — Google · Coursera (June 2026)
 - [AI Fluency for Students](https://verify.skilljar.com/c/8buxvdetvbxn) — Anthropic (May 2026)
 - [Canva Visual Suite](https://www.canva.com/design-school/certification-award/0dae3592-0042-4530-8b5a-c7cf09c23677) — Canva (November 2025)
@@ -46,7 +58,7 @@ Jubayer Ahmad is a BBA student at IBA, University of Rajshahi who combines analy
 ## Skills
 
 - **Technical & Tools:** Google Workspace, Google Apps Script, SQL, Power BI, Looker, Video Editing, MS Office, Canva
-- **Leadership & Strategy:** Product Operations, Leadership, Brand Management, Content Management, Analytical Ability, Team Coordination, Community Building, Content Strategy, Project Management
+- **Working Style:** Team Coordination, Content Writing, Project Management, Community Building
 
 ## Education
 
